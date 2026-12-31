@@ -1,10 +1,9 @@
 /**
  * Centralized portfolio data for Dev — Software Engineer.
- * Edit this file to update contact details, skills, experience, projects, or education.
- * Note: Employer name is intentionally anonymized for confidentiality.
+ * Employer name is intentionally anonymized for confidentiality.
  */
 
-window.PORTFOLIO_DATA = {
+export const portfolioData = {
   profile: {
     name: "Dev",
     monogram: "D",
@@ -12,16 +11,36 @@ window.PORTFOLIO_DATA = {
     headline: "Designing scalable web, desktop & backend systems.",
     location: "Rajkot, Gujarat, India",
     locationShort: "Rajkot, IN",
+    timezone: "IST (UTC+5:30)",
     phone: "+91-9510539837",
     phoneHref: "tel:+919510539837",
-    email: "devvv@gmail.com",
-    emailHref: "mailto:devvv@gmail.com",
-    githubHandle: "github.com/mayank-6985",
-    githubUrl: "https://github.com/mayank-6985",
-    availability: "Software Engineer · Full-Stack & Desktop",
+    email: "devvv7256@gmail.com",
+    emailHref: "mailto:devvv7256@gmail.com",
+    heroSummary:
+      "Hands-on Software Engineer specializing in JavaScript, React.js, Node.js, Express.js, PostgreSQL and Electron.js — focused on clean, maintainable code, RESTful API design, system architecture, and end-to-end delivery of ERP, HRMS and business platforms.",
     summary:
       "Software Engineer with hands-on experience designing, developing and delivering scalable web and cross-platform desktop applications. Proficient in JavaScript, React.js, Node.js, Express.js, PostgreSQL and Electron.js, with a focus on clean, maintainable code, RESTful API design and system architecture. Delivered ERP, HRMS and business platforms, and lead project planning and delivery."
   },
+
+  navLinks: [
+    { id: "about", label: "About" },
+    { id: "skills", label: "Skills" },
+    { id: "experience", label: "Experience" },
+    { id: "projects", label: "Projects" },
+    { id: "education", label: "Education" },
+    { id: "contact", label: "Contact" }
+  ],
+
+  pillars: [
+    {
+      label: "Architecture",
+      text: "Relational schemas in PostgreSQL, clean Express.js services, and predictable React.js state management."
+    },
+    {
+      label: "Execution",
+      text: "Agile collaboration from requirements to release, coordinating tasks and delivery across web and desktop products."
+    }
+  ],
 
   highlights: [
     {
@@ -80,7 +99,7 @@ window.PORTFOLIO_DATA = {
       label: "Tools",
       description: "Version control, API verification, editor workflow & package management.",
       icon: "wrench",
-      items: ["Git", "GitHub", "VS Code", "Postman", "npm"]
+      items: ["Git", "VS Code", "Postman", "npm"]
     },
     {
       id: "concepts",
@@ -104,10 +123,11 @@ window.PORTFOLIO_DATA = {
     {
       role: "Software Developer Engineer & Project Manager",
       period: "March 2026 – Present",
-      company: "Anonymous",
+      company: "Shivvilon Solutions",
       location: "Rajkot",
-      confidentialNote: "Company name withheld",
+      // confidentialNote: "Company name withheld",
       type: "Full-Time",
+      isCurrent: true,
       bullets: [
         "Design, develop and maintain scalable web applications and cross-platform desktop software.",
         "Architect backend API services and relational database schemas using Node.js, Express.js and PostgreSQL.",
@@ -120,10 +140,11 @@ window.PORTFOLIO_DATA = {
     {
       role: "Software Engineering Intern",
       period: "December 2025 – February 2026",
-      company: "Anonymous",
+      company: "Shivvilon Solutions",
       location: "Rajkot",
-      confidentialNote: "Company name withheld",
+      // confidentialNote: "Company name withheld",
       type: "Internship · 3 Months",
+      isCurrent: false,
       bullets: [
         "Built responsive web applications and cross-platform desktop software; set up PostgreSQL tables and Node.js and Express.js API services.",
         "Completed the 3-month internship and moved into a full-time Software Developer Engineer role."
@@ -132,10 +153,18 @@ window.PORTFOLIO_DATA = {
     }
   ],
 
+  projectCategories: [
+    { id: "all", label: "All" },
+    { id: "desktop", label: "Desktop" },
+    { id: "backend", label: "Backend & API" },
+    { id: "fullstack", label: "Full-Stack & Web" }
+  ],
+
   projects: [
     {
       id: "gst-desktop-erp",
       title: "GST Desktop ERP",
+      resumeSuffix: "",
       subtitle: "Cross-Platform Desktop ERP with GST Support",
       category: "desktop",
       categoryLabel: "Desktop",
@@ -156,6 +185,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "hardware-erp-system",
       title: "Hardware ERP System",
+      resumeSuffix: "",
       subtitle: "Backend APIs & Relational Database Architecture",
       category: "backend",
       categoryLabel: "Backend & API",
@@ -175,6 +205,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "atalkarya-hrms",
       title: "Atalkarya HRMS",
+      resumeSuffix: " (Admin Panel, Employee Portal, Attendance App)",
       subtitle: "Admin Panel, Employee Portal & Attendance App",
       category: "fullstack",
       categoryLabel: "Full-Stack & Web",
@@ -194,6 +225,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "pixsyglobal",
       title: "PixsyGlobal Website & Admin Panel",
+      resumeSuffix: "",
       subtitle: "Web Platform & Nested Admin Dashboard",
       category: "fullstack",
       categoryLabel: "Full-Stack & Web",
@@ -216,10 +248,15 @@ window.PORTFOLIO_DATA = {
     {
       degree: "Bachelor of Computer Applications (BCA)",
       institution: "Bhakta Kavi Narsinh Mehta University, Junagadh",
-      period: "Graduated: March 2025",
-      highlights: [
-        "Undergraduate degree focused on computer applications, software development, and database fundamentals."
-      ]
+      period: "Graduated: March 2025"
     }
+  ],
+
+  heroStackRows: [
+    { label: "Frontend", values: ["React.js", "HTML5", "CSS3", "Bootstrap"] },
+    { label: "Desktop", values: ["Electron.js", "JavaScript (ES6+)"] },
+    { label: "Backend", values: ["Node.js", "Express.js", "REST APIs"] },
+    { label: "Data", values: ["PostgreSQL", "Prisma ORM", "MongoDB"] },
+    { label: "Delivery", values: ["Git", "Postman", "Agile", "PM"] }
   ]
 };
