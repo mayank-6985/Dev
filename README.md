@@ -2,11 +2,11 @@
 
 A modern, responsive personal portfolio built with **React 19**, **Vite 6**, **Lucide Icons**, and custom CSS design tokens.
 
-## Privacy & Profile Details
+## Profile Details
 
 - **Name:** `Dev`
-- **Email:** `devvv@gmail.com`
-- **Employer:** Anonymized (`Anonymous, Rajkot`) — company name omitted throughout the app and printable resume
+- **Email:** `devvv7256@gmail.com`
+- **Employer:** `Shivvilon Solutions, Rajkot`
 
 ## Project Structure
 
@@ -32,7 +32,7 @@ A modern, responsive personal portfolio built with **React 19**, **Vite 6**, **L
     │   ├── HeroConsole.jsx       # Tabbed Overview / Stack / Career profile card
     │   ├── About.jsx             # Summary, pillars & grounded highlights
     │   ├── Skills.jsx            # Filterable technical skill matrix
-    │   ├── Experience.jsx        # Anonymized vertical career timeline
+    │   ├── Experience.jsx        # Vertical career timeline
     │   ├── Projects.jsx          # Filterable project showcase grid
     │   ├── ProjectMockup.jsx     # Custom theme-aware UI/architecture mockups
     │   ├── ProjectModal.jsx      # Portal-based project case study modal

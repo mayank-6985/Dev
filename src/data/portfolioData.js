@@ -1,6 +1,5 @@
 /**
  * Centralized portfolio data for Dev — Software Engineer.
- * Employer name is intentionally anonymized for confidentiality.
  */
 
 export const portfolioData = {
@@ -125,7 +124,6 @@ export const portfolioData = {
       period: "March 2026 – Present",
       company: "Shivvilon Solutions",
       location: "Rajkot",
-      // confidentialNote: "Company name withheld",
       type: "Full-Time",
       isCurrent: true,
       bullets: [
@@ -142,7 +140,6 @@ export const portfolioData = {
       period: "December 2025 – February 2026",
       company: "Shivvilon Solutions",
       location: "Rajkot",
-      // confidentialNote: "Company name withheld",
       type: "Internship · 3 Months",
       isCurrent: false,
       bullets: [

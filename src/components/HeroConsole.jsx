@@ -1,5 +1,5 @@
 import { useRef, useState } from "react";
-import { Lock } from "lucide-react";
+import { Building2 } from "lucide-react";
 import { SpotlightCard } from "./SpotlightCard";
 
 const TABS = [
@@ -11,6 +11,7 @@ const TABS = [
 export function HeroConsole({ profile, stackRows, experience, education }) {
   const [activeTab, setActiveTab] = useState("overview");
   const tabRefs = useRef([]);
+  const currentRole = experience[0];
 
   const handleKeyDown = (event, index) => {
     if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
@@ -71,7 +72,7 @@ export function HeroConsole({ profile, stackRows, experience, education }) {
                   <span className="tok-str">"{profile.location}"</span>,
                   {"\n  "}
                   <span className="tok-key">"employer"</span>:{" "}
-                  <span className="tok-muted">"Anonymous (Confidential)"</span>,
+                  <span className="tok-str">"{currentRole?.company}"</span>,
                   {"\n  "}
                   <span className="tok-key">"focus"</span>: [
                   {"\n    "}
@@ -92,8 +93,8 @@ export function HeroConsole({ profile, stackRows, experience, education }) {
               </pre>
               <div className="console-foot">
                 <span className="console-foot-label">
-                  <Lock size={13} strokeWidth={1.8} />
-                  Employer anonymized
+                  <Building2 size={13} strokeWidth={1.8} />
+                  {currentRole?.company}, {currentRole?.location}
                 </span>
                 <span className="mono-dim">Mar 2026 – Present</span>
               </div>

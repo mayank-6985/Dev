@@ -41,7 +41,7 @@ export function ResumeModal({ isOpen, data, onClose }) {
         <div className="resume-modal-bar no-print">
           <div>
             <h2 id="resume-modal-title">Resume Preview</h2>
-            <p>Formatted for A4 PDF export · Employer name withheld for confidentiality.</p>
+            <p>Formatted for A4 PDF export.</p>
           </div>
           <div className="resume-modal-actions">
             <button

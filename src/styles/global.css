@@ -1205,15 +1205,6 @@ button {
   color: var(--text-muted);
 }
 
-.confidential-tag {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  color: var(--text-muted);
-  padding: 2px 8px;
-  border-radius: 6px;
-  border: 1px dashed var(--border-strong);
-}
-
 .timeline-bullets {
   margin: 0 0 20px;
   padding-left: 18px;

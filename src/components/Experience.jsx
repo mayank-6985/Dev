@@ -1,4 +1,4 @@
-import { Lock } from "lucide-react";
+import { Building2 } from "lucide-react";
 import { SpotlightCard } from "./SpotlightCard";
 
 export function Experience({ experience }) {
@@ -11,7 +11,7 @@ export function Experience({ experience }) {
             Experience
           </h2>
           <p className="section-subtitle">
-            Hands-on engineering growth and project leadership. Employer name withheld for privacy.
+            Hands-on engineering growth and project leadership.
           </p>
         </div>
 
@@ -29,14 +29,9 @@ export function Experience({ experience }) {
               </div>
               <div className="timeline-meta">
                 <span className="company-pill">
-                  <Lock size={14} strokeWidth={1.8} />
+                  <Building2 size={14} strokeWidth={1.8} />
                   {exp.company}, {exp.location}
                 </span>
-                {exp.confidentialNote && (
-                  <span className="confidential-tag" title="Employer name intentionally withheld">
-                    {exp.confidentialNote}
-                  </span>
-                )}
                 <span className="mono-dim">· {exp.type}</span>
               </div>
               <ul className="timeline-bullets">
